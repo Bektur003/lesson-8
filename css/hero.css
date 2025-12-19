@@ -1,0 +1,93 @@
+.hero {
+    display: flex;
+}
+
+.hero .left {
+    background-color: #E7FAFE;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.hot-recipes {
+    width: 156px;
+    background-color: white;
+    padding: 11px 20px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.left h1 {
+    font-size: 64px;
+    width: 520px;
+    line-height: 100%;
+    font-weight: 600;
+    margin-bottom: 24px;
+    font-family: "inter", sans-serif;
+}
+
+.left > p {
+    font-weight: 400;
+    font-family:"inter", sans-serif;
+    width: 520px;
+    margin-bottom: 30px;
+    color: #00000060;
+    line-height: 28px;
+}
+
+.left button {
+    padding: 8px 16px;
+    border-radius: 30px;
+    background-color: #00000005;
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "inter", sans-serif;
+    cursor: pointer;
+    margin-right: 16px;
+}
+
+.hero-avatar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.hero-avatar button {
+    padding: 18px 26px;
+    gap: 17px;
+    border-radius: 16px;
+    background-color: black;
+    color: white;
+
+}
+.author {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.categories-section {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.categories-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}

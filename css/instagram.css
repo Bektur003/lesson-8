@@ -1,0 +1,62 @@
+.insta-text {
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: 48px;
+}
+
+.insta-text h2 {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.insta-text p {
+text-align: center;
+color: gray;
+font-size: 30px
+}
+
+.insta-img-1 {
+align-items: center;
+width: 290px;
+height: 290px;
+top: 4330.76px;
+left: 80px;
+}
+
+.i-cards {
+    display: flex;
+    gap: 40px;
+}
+
+.i-card {
+    width: 290px;
+    /* border: 1px solid red; */
+}
+.card-top {
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-top > div {
+    display: flex;
+    gap: 8px;
+}
+
+.tochki span {
+    width: 5px;
+    height: 5px;
+     background-color: red;
+    border-radius: 50%;
+    display: inline-block;
+}
+.card-btns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.end-img{
+    align-items: center;
+    justify-content: space-between;
+}

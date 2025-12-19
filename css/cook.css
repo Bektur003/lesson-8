@@ -1,0 +1,48 @@
+.povar {
+    display: flex;
+    margin-top: 100px;
+}
+
+.left-povar {
+    width: 526;
+    height: 356;
+    top: 3403px;
+    left: 80px;
+    opacity: 1;
+    border-radius: 16px;
+    margin-left: 20px;
+}
+
+    .right-povar img {
+    width: 710px;
+    height: 597px;
+}
+
+.left-povar button {
+    padding: 18px 26px;
+    gap: 17px;
+    border-radius: 16px;
+    background-color: black;
+    color: white;
+}
+
+.left-povar h2 {
+    margin-top: 130px;
+    margin-bottom: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+}
+.left-povar p {
+    width: 508;
+    height: 84;
+    top: 3543px;
+    left: 80px;
+    opacity: 1;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-bottom: 70px;
+}

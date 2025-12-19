@@ -1,0 +1,78 @@
+section.simple h3,
+section.simple p {
+  text-align: center;
+}
+
+section.simple h3 {
+  font-size: 48px;
+  margin-bottom: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+
+section.simple p {
+  color: #777;
+  font-size: 16px;
+  max-width: 702px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  margin: 0 auto 96px;
+  line-height: 28px
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.s-card {
+  background: linear-gradient(180deg, rgba(231, 249, 253, 0) 0%, #E7F9FD 100%);
+  transition: transform 0.2s ease;
+  width: 400px;
+  border-radius: 30px;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-img  {
+  padding: 16px 16px 24px;
+}
+
+.card-img img {
+  width: 100%;
+  border-radius: 30px;
+  height: 250px;
+}
+
+.card-text {
+  padding: 0 24px;
+  padding-bottom: 32px;
+}
+
+.card-text h4 {
+  font-size: 24px;
+  width: 352px;
+  margin-bottom: 24px;
+}
+
+.card-text button {
+  background: none;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.card-text button img {
+  width: 18px;
+  height: 18px
+}
+.s-card.s-card-6  img {
+  width: 100%;
+  display: block;
+}
